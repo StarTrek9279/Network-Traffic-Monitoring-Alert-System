@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Database & runtime data
+*.db
+report/
+plots/
+latest_db.txt
+
+# Temporary / misc
+tempCodeRunnerFile.py
+rules_that_can_be_added.txt
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
