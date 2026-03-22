@@ -83,22 +83,14 @@ This project captures live network packets, analyzes them using sliding window t
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/REPO_NAME.git
-cd REPO_NAME
+git clone https://StarTrek9279/Network-Traffic-Monitoring-Alert-System
+cd Network-Traffic-Monitoring-Alert-System
 ```
+
 
 ---
 
-### 2. (Recommended) Create Virtual Environment
-
-```bash
-python -m venv venv
-venv\Scripts\activate      # Windows
-```
-
----
-
-### 3. Install Dependencies
+### 2. Install Dependencies
 
 ```bash
 python -m pip install scapy matplotlib
