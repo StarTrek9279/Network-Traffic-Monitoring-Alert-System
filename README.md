@@ -83,7 +83,7 @@ This project captures live network packets, analyzes them using sliding window t
 ### 1. Clone the Repository
 
 ```bash
-git clone https://StarTrek9279/Network-Traffic-Monitoring-Alert-System
+git clone https://github.com/StarTrek9279/Network-Traffic-Monitoring-Alert-System
 cd Network-Traffic-Monitoring-Alert-System
 ```
 
