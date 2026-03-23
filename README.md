@@ -146,21 +146,25 @@ Edit `config.json`:
   "paths": {
     "report_dir": "report",
     "plots_dir": "plots",
-    "latest_db_file": "latest_db.txt"
+    "latest_db_file": "latest_db_file.txt"
+  },
+  "capture": {
+    "interface": "Wi-Fi",
+    "filter": "tcp"
   },
   "rules": {
     "high_packet_rate": {
-      "threshold": 100,
-      "cooldown": 5,
+      "threshold": 200,
+      "cooldown": 30,
       "enabled": true
     },
     "high_bandwidth": {
-      "threshold": 50000,
-      "cooldown": 5,
+      "threshold": 5000000,
+      "cooldown": 30,
       "enabled": true
     },
     "suspicious_ports": {
-      "ports": [22, 23, 3389],
+      "ports": [21, 23, 445, 3389],
       "enabled": true
     }
   }

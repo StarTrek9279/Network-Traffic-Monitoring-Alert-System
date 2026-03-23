@@ -230,7 +230,8 @@ class TrafficAnalyser:
                 f"[LIVE] pkts={self.packet_count} | "
                 f"in={self.inbound_pkt} out={self.outbound_pkt} | "
                 f"rate={packet_rate:.1f} pkt/s | "
-                f"bw={packet_bandwidth/1024:.1f} KB/s",
+                f"bw={packet_bandwidth/1024:.1f} KB/s | ",
+                f"time elapsed={(self.current_time-self.starting_time):.1f} s",
                 end="\r", flush =True
             )
             self.last_status_print = current_time
